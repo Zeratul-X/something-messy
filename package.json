@@ -1,0 +1,24 @@
+{
+  "name": "something-messy",
+  "version": "1.0.0",
+  "description": "Monorepo project",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.20.0",
+  "devDependencies": {
+    "oxlint": "^1.26.0",
+    "oxlint-tsgolint": "^0.5.1"
+  },
+  "dependencies": {
+    "normalize.css": "^8.0.1"
+  }
+}
